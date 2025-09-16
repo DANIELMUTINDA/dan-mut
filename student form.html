@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Form</title>
+  <style>
+    body { font-family: Arial; background: #f9f9f9; display: flex; justify-content: center; padding-top: 50px; }
+    .container { background: white; padding: 30px; border-radius: 10px; width: 400px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+    h2 { text-align: center; }
+    label { display: block; margin-top: 15px; }
+    input, select, button {
+      width: 100%; padding: 10px; margin-top: 5px;
+      border-radius: 5px; border: 1px solid #ccc;
+    }
+    button { background-color: #4CAF50; color: white; border: none; margin-top: 20px; }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>Student Details</h2>
+    <form action="https://formsubmit.co/danielgraphics1234@gmail.com" method="POST">
+      <label>First Name:</label>
+      <input type="text" name="First Name" required>
+
+      <label>Second Name:</label>
+      <input type="text" name="Second Name" required>
+
+      <label>Phone Number:</label>
+      <input type="tel" name="Phone" pattern="[0-9]{10}" required>
+
+      <label>ID Number:</label>
+      <input type="number" name="ID Number" required>
+
+      <label>Admission Number:</label>
+      <input type="text" name="Admission No" required>
+
+      <label>Class:</label>
+      <input type="text" name="Class" required>
+
+      <label>Intake:</label>
+      <select name="Intake" required>
+        <option value="">Select Intake</option>
+        <option value="January">January</option>
+        <option value="May">May</option>
+        <option value="September">September</option>
+      </select>
+
+      <!-- This disables CAPTCHA -->
+      <input type="hidden" name="_captcha" value="false">
+
+      <!-- Success redirect (optional) -->
+      <input type="hidden" name="_next" value="thanks.html">
+
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+
+</body>
+</html>
